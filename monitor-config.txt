@@ -1,0 +1,40 @@
+# ============================================
+# Process Monitor - Configuration
+# ============================================
+# Lines starting with # are comments.
+# Restart the monitor after editing this file.
+# ============================================
+
+# How often to refresh readings (seconds)
+refresh_seconds=3
+
+# Window title shown in the title bar
+window_title=Service Monitor
+
+# --------------------------------------------
+# Monitored processes
+# --------------------------------------------
+# Add one [process] block per service.
+#   name        = Windows process name (without .exe)
+#   label       = Friendly name shown in the UI
+#   cpu_amber   = CPU % threshold for amber warning
+#   cpu_red     = CPU % threshold for red alert
+#   ram_amber_mb = RAM (MB) threshold for amber warning
+#   ram_red_mb   = RAM (MB) threshold for red alert
+# --------------------------------------------
+
+[process]
+name=notepad
+label=API Service
+cpu_amber=25
+cpu_red=50
+ram_amber_mb=400
+ram_red_mb=800
+
+[process]
+name=explorer
+label=ERP System
+cpu_amber=40
+cpu_red=70
+ram_amber_mb=800
+ram_red_mb=1500
